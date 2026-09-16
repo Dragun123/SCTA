@@ -170,8 +170,11 @@ FactionIndexMap = {}
 -- file designator to faction key
 FactionDesToKey = {}
 
+FactionInUnitBpToKey = {}
+
 for index, value in Factions do
     FactionIndexMap[value.Key] = index
     FactionDesToKey[value.CampaignFileDesignator] = value.Key
+    FactionInUnitBpToKey[value.FactionInUnitBp] = index
 end
 --LOG('Resulting Table'..repr(Factions))

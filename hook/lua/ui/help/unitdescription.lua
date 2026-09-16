@@ -1,51 +1,51 @@
     -- Commanders
-    Description['corcom'] = "Towering Kbot with basic engineering suite armed with the Disintigration Gun and a personal cloaking device. A Hero for Collective Conscious who seeks to bring defeat to ARM Vermin"
-    Description['armcom'] = "Towering Kbot with basic engineering suite armed with the Disintigration Gun and a personal cloaking device. A Freedom Fighter for Humanity who seeks to take down the CORE Tyrants"
+    Description['corcom'] = "<LOC corcom_help> Towering Kbot with basic engineering suite armed with the Disintigration Gun and a personal cloaking device. A Hero for Collective Conscious who seeks to bring defeat to ARM Vermin"
+    Description['armcom'] = "<LOC armcom_help> Towering Kbot with basic engineering suite armed with the Disintigration Gun and a personal cloaking device. A Freedom Fighter for Humanity who seeks to take down the CORE Tyrants"
     
     -- Engineers
       -- T1 Con Kbot
-    Description['corck'] = "A CORE Engineering Kbot. Includes a Tech Level 2 military engineering suite including the Advanced Kbot Lab."
-    Description['armck'] = "An ARM Engineering Kbot. Includes a Tech Level 2 military engineering suite including the Advanced Kbot Lab."
+    Description['corck'] = "<LOC corck_help> A CORE Engineering Kbot. Includes a Tech Level 2 military engineering suite including the Advanced Kbot Lab."
+    Description['armck'] = "<LOC armck_help> An ARM Engineering Kbot. Includes a Tech Level 2 military engineering suite including the Advanced Kbot Lab."
     
       -- T2 Con Kbot
-    Description['corack'] = "A CORE Advanced Engineering Kbot. Builds Tech Level 2 and 3 structures including the Krogoth Gantry"
-    Description['armack'] = "An ARM Advanced Engineering Kbot. Builds Tech Level 2 and 3 structures including the Drake Gantry"
+    Description['corack'] = "<LOC corack_help> A CORE Advanced Engineering Kbot. Builds Tech Level 2 and 3 structures including the Krogoth Gantry"
+    Description['armack'] = "<LOC armack_help> An ARM Advanced Engineering Kbot. Builds Tech Level 2 and 3 structures including the Drake Gantry"
     
       -- T2 Specialist KBot
-    Description['cornecro'] = "An Advanced Engineer Unit. No engineering suite. Quickly rebuilds dead units instead of reclaiming them."
-    Description['armfark'] = "An Advanced Engineer Unit. No engineering suite. The Fast Assist/Repair Kbot. Small mobile frame for reclaiming wrecks and assisting factories"
+    Description['cornecro'] = "<LOC cornecro_help> An Advanced Engineer Unit. No engineering suite. Quickly rebuilds dead units instead of reclaiming them."
+    Description['armfark'] = "<LOC armfark_help> An Advanced Engineer Unit. No engineering suite. The Fast Assist/Repair Kbot. Small mobile frame for reclaiming wrecks and assisting factories"
     
       -- T1 Vehicle Con
-    Description['armcv'] = "An Engineering Vehicle. Includes a Tech Level 2 military engineering suite including the Advanced Vehicle Plant."
-    Description['corcv'] = "An Engineering Vehicle. Includes a Tech Level 2 military engineering suite including the Advanced Vehicle Plant."
+    Description['armcv'] = "<LOC armcv_help> An Engineering Vehicle. Includes a Tech Level 2 military engineering suite including the Advanced Vehicle Plant."
+    Description['corcv'] = "<LOC corcv_help> An Engineering Vehicle. Includes a Tech Level 2 military engineering suite including the Advanced Vehicle Plant."
     
       -- T2 Vehicle Con
-    Description['coracv'] = "An Advanced Engineering Vehicle. Includes a Tech Level 3 engineering suite including the Krogoth Gantry"
-    Description['armacv'] = "An Advanced Engineering Vehicle. Includes a Tech Level 3 engineering suite including the Drake Gantry"
+    Description['coracv'] = "<LOC coracv_help> An Advanced Engineering Vehicle. Includes a Tech Level 3 engineering suite including the Krogoth Gantry"
+    Description['armacv'] = "<LOC armacv_help> An Advanced Engineering Vehicle. Includes a Tech Level 3 engineering suite including the Drake Gantry"
     
       -- T1 Naval Con Ship
-    Description['corcs'] = "An Engineering Ship. Includes a naval engineering suite and may construct the Advanced Ship Yard. Has same the abilities of the Necro in SCTABalance."
-    Description['armcs'] = "An Engineering Ship. Includes a naval engineering suite and may construct the Advanced Ship Yard. Has same the abilities of the FARK in SCTABalance."
+    Description['corcs'] = "<LOC corcs_help> An Engineering Ship. Includes a naval engineering suite and may construct the Advanced Ship Yard. Has same the abilities of the Necro in SCTABalance."
+    Description['armcs'] = "<LOC armcs_help> An Engineering Ship. Includes a naval engineering suite and may construct the Advanced Ship Yard. Has same the abilities of the FARK in SCTABalance."
     
       -- T2 Naval Con Sub
-    Description['coracsub'] = "An Advanced Engineering Sub. Includes a T2 naval engineering suite and may construct the Seaplane Platform"
-    Description['armacsub'] = "An Advanced Engineering Sub. Includes a T2 naval engineering suite and may construct the Seaplane Platform"
+    Description['coracsub'] = "<LOC coracsub_help> An Advanced Engineering Sub. Includes a T2 naval engineering suite and may construct the Seaplane Platform"
+    Description['armacsub'] = "<LOC armacsub_help> An Advanced Engineering Sub. Includes a T2 naval engineering suite and may construct the Seaplane Platform"
     
       -- T1 Air Con
-    Description['armca'] = "An Engineering Aircraft Builds T1 Economic and T2 Military"
-    Description['corca'] = "An Engineering Aircraft Builds T1 Economic and T2 Military"
+    Description['armca'] = "<LOC corca_help> An Engineering Aircraft Builds T1 Economic and T2 Military"
+    Description['corca'] = "<LOC armca_help> An Engineering Aircraft Builds T1 Economic and T2 Military"
     
       -- T2 Air Con
-    Description['coraca'] = "An Advanced Engineering Aircraft can build T2 and T3 but not T1 building"
-    Description['armaca'] = "An Advanced Engineering Aircraft can build T2 and T3 but not T1 building"
+    Description['coraca'] = "<LOC coraca_help> An Advanced Engineering Aircraft can build T2 and T3 but not T1 building"
+    Description['armaca'] = "<LOC armaca_help> An Advanced Engineering Aircraft can build T2 and T3 but not T1 building"
     
       -- Hover Con
-    Description['corch'] = "An Engineering Hovercraft Builds T1 Economic and T2 Military"
-    Description['armch'] = "An Engineering Hovercraft Builds T1 Economic and T2 Military"
+    Description['corch'] = "<LOC corch_help> An Engineering Hovercraft Builds T1 Economic and T2 Military"
+    Description['armch'] = "<LOC armch_help> An Engineering Hovercraft Builds T1 Economic and T2 Military"
     
       -- Seaplane Con
-    Description['armcsa'] = "An Engineering Seaplane Builds T1 Economic and T2 Military"
-    Description['corcsa'] = "An Engineering Seaplane Builds T1 Economic and T2 Military"
+    Description['armcsa'] = "<LOC armcsa_help> An Engineering Seaplane Builds T1 Economic and T2 Military"
+    Description['corcsa'] = "<LOC corcsa_help> An Engineering Seaplane Builds T1 Economic and T2 Military"
 
       --- T1 Minelayer
     Description['armmlv'] = "<LOC armmlv_help> An Engineering Unit, can only build mines."  
