@@ -20,7 +20,7 @@ AIOpts = {}
 -- Nothing changes in a lobby that enables none of these mods.
 --------------------------------------------------------------------------------------------------
 do
-    local VERSION = 2
+    local VERSION = 3
 
     -- this mod's factions
     local GROUP = {
@@ -319,6 +319,7 @@ do
             local Prefs = import('/lua/user/prefs.lua')
             local oldSetPref = Prefs.SetToCurrentProfile
             local allMods = import('/lua/mods.lua').AllMods()
+            local diskInfo = rawget(_G, 'DiskGetFileInfo')
             if not Callable(doscriptFn) or type(tooltips) ~= 'table' or type(ainames) ~= 'table'
                 or not Callable(oldUIFile) or not Callable(oldSetPref) or not Callable(Prefs.GetFromCurrentProfile)
                 or type(allMods) ~= 'table' then
@@ -390,6 +391,9 @@ do
                     local id = 'lobbyfactions_' .. f.Key
                     tooltips[id] = (g.def.tooltips and g.def.tooltips[f.Key]) or { title = f.DisplayName, description = g.def.name }
                     f.TooltipID = id
+                    -- slot dropdowns: an icon the size of the base game's (18 px), when the mod has one
+                    local slotIcon = g.mod.location .. g.def.textures .. f.Key .. '/slot_ico.dds'
+                    if Callable(diskInfo) and diskInfo(slotIcon) then f.SmallIcon = slotIcon end
                     -- AI names are drawn by faction before AI factions are mapped back at launch
                     if not ainames[f.Key] then ainames[f.Key] = ainames[S.stockOf[f.Key]] end
                 end
@@ -605,21 +609,25 @@ do
             local catcher = {}
             R.catcher = catcher
             catcher.__index = (prevMt and prevMt.__index) or _G
+            -- the wrappers are built when the first of these is defined, long after every mod's file
+            -- has registered, so the newest copy's are used
+            local first = { GetSanitisedLastFaction = true, SetSlotInfo = true, UpdateAvailableSlots = true,
+                CreateUI_Faction_Selector = true, RefreshLobbyBackground = true, InitHostUtils = true }
             catcher.__newindex = function(t, k, v)
-                if not R.wrappers then
+                if not R.wrappers and first[k] then
                     local ok, res = pcall(R.factory)
                     if ok and type(res) == 'table' then R.wrappers = res else R.wrappers = {}; Warn(res) end
                     R.pending = 0
                     for _ in R.wrappers do R.pending = R.pending + 1 end
                 end
-                local wrap = R.wrappers[k]
+                local wrap = R.wrappers and R.wrappers[k]
                 if wrap and Callable(v) then
                     R.wrappers[k] = nil
                     R.pending = R.pending - 1
                     local ok, res = pcall(wrap, v)
                     if ok and Callable(res) then v = res else Warn(res) end
                 end
-                if R.pending == 0 and getmetatable(t) == catcher then
+                if R.wrappers and R.pending == 0 and getmetatable(t) == catcher then
                     setmetatable(t, prevMt)
                 end
                 if Callable(prevNewIndex) then
