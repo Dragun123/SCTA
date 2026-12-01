@@ -77,7 +77,7 @@ end
 function TAAINewExpansionBase(aiBrain, baseName, position, builder, constructionData)
     local radius = constructionData.ExpansionRadius or 100
         if not aiBrain.BuilderManagers or aiBrain.BuilderManagers[baseName] or not builder.BuilderManagerData then
-            #LOG('*AI DEBUG: ARMY ' .. aiBrain:GetArmyIndex() .. ': New Engineer for expansion base - ' .. baseName)
+            --#LOG('*AI DEBUG: ARMY ' .. aiBrain:GetArmyIndex() .. ': New Engineer for expansion base - ' .. baseName)
             builder.BuilderManagerData.EngineerManager:RemoveUnit(builder)
             aiBrain.BuilderManagers[baseName].EngineerManager:AddUnit(builder, true)
             return
@@ -87,7 +87,7 @@ function TAAINewExpansionBase(aiBrain, baseName, position, builder, construction
         builder.BuilderManagerData.EngineerManager:RemoveUnit(builder)
         aiBrain.BuilderManagers[baseName].EngineerManager:AddUnit(builder, true)
 
-        # Iterate through bases finding the value of each expansion
+        --#Iterate through bases finding the value of each expansion
         local baseValues = {}
         local highPri = false
         for templateName, baseData in BaseBuilderTemplates do
@@ -100,7 +100,7 @@ function TAAINewExpansionBase(aiBrain, baseName, position, builder, construction
             end
         end
 
-        # Random to get any picks of same value
+        ---Random to get any picks of same value
         local validNames = {}
         for k,v in baseValues do
             if v.Value == highPri then
